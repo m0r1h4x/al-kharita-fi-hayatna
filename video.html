@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>فيديو الدرس — إطارات</title>
+<style>
+@font-face{font-family:"Cairo";src:url("assets/fonts/Cairo.ttf") format("truetype");font-weight:200 1000}
+@font-face{font-family:"Tajawal";src:url("assets/fonts/Tajawal-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:"Tajawal";src:url("assets/fonts/Tajawal-Bold.ttf") format("truetype");font-weight:700}
+@font-face{font-family:"Tajawal";src:url("assets/fonts/Tajawal-ExtraBold.ttf") format("truetype");font-weight:800}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Tajawal",sans-serif;background:#0B2A45;color:#10243A}
+.vscene{
+  width:1920px;height:1080px;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#F8FCFD 0%,#FDFAF3 100%);
+  padding:90px 110px;display:flex;flex-direction:column;justify-content:center;
+}
+.vscene::before{
+  content:"";position:absolute;width:900px;height:900px;border-radius:50%;
+  background:radial-gradient(circle,#DDF3F8 0%,transparent 65%);
+  top:-320px;left:-260px;
+}
+.vscene::after{
+  content:"";position:absolute;width:760px;height:760px;border-radius:50%;
+  background:radial-gradient(circle,#FDEBC8 0%,transparent 65%);
+  bottom:-360px;right:-240px;
+}
+.kicker{
+  display:inline-block;align-self:flex-start;background:#E0F2F7;color:#0E7490;
+  font-weight:800;font-size:26px;padding:10px 26px;border-radius:99px;margin-bottom:26px;position:relative;z-index:2;
+}
+h1{font-family:"Cairo";font-size:128px;line-height:1.02;font-weight:900;letter-spacing:-3px;position:relative;z-index:2}
+h1 em{font-style:normal;background:linear-gradient(120deg,#0E7490,#22D3EE 60%,#F59E0B);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-family:"Cairo";font-size:84px;line-height:1.2;font-weight:900;position:relative;z-index:2}
+p{font-size:38px;line-height:1.8;color:#3B5266;position:relative;z-index:2}
+.sub{font-size:34px;color:#5B7085;margin-top:18px}
+.row{display:flex;align-items:center;gap:60px;position:relative;z-index:2}
+.col{flex:1}
+.footer{position:absolute;bottom:50px;right:110px;left:110px;display:flex;justify-content:space-between;font-size:24px;color:#7A8FA0;z-index:3}
+.map{width:760px;border-radius:34px;box-shadow:0 50px 90px -40px rgba(16,36,58,.55);border:14px solid #fff;transform:rotate(-2deg)}
+.badge{position:absolute;top:70px;left:80px;background:#fff;border-radius:22px;padding:18px 30px;font-weight:800;font-size:26px;color:#0E7490;box-shadow:0 20px 40px -24px rgba(16,36,58,.5);z-index:3}
+
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:50px;position:relative;z-index:2}
+.card{background:#fff;border:1px solid #E6EFF3;border-radius:30px;padding:42px 28px;text-align:center;box-shadow:0 30px 60px -40px rgba(16,36,58,.4)}
+.card .ic{font-size:86px;display:block;margin-bottom:20px}
+.card h3{font-family:"Cairo";font-size:38px;margin-bottom:10px}
+.card p{font-size:26px;line-height:1.6;color:#5B7085}
+
+.eq{display:flex;align-items:center;gap:36px;margin-top:60px;position:relative;z-index:2}
+.eq .box{background:#fff;border:2px solid #DCEAF0;border-radius:28px;padding:34px 46px;font-family:"Cairo";font-size:76px;font-weight:900;box-shadow:0 30px 60px -40px rgba(16,36,58,.35)}
+.eq .op{font-size:60px;color:#8AA0B0;font-weight:800}
+.eq .res{background:linear-gradient(135deg,#0E7490,#0891B2);color:#fff;border:0;font-size:92px}
+.ruler{margin-top:50px;height:110px;position:relative;z-index:2}
+.ruler .bar{height:14px;border-radius:99px;background:repeating-linear-gradient(90deg,#0E7490 0 8%,#E7EEF3 8% 10%)}
+.ruler .labels{display:flex;justify-content:space-between;margin-top:18px;font-size:26px;color:#5B7085;font-weight:700}
+
+.bands{display:flex;flex-direction:column;gap:26px;margin-top:44px;position:relative;z-index:2}
+.band{display:flex;align-items:center;gap:34px;background:#fff;border-radius:26px;padding:26px 38px;box-shadow:0 26px 50px -40px rgba(16,36,58,.4)}
+.band .sw{width:90px;height:90px;border-radius:22px;flex:none}
+.band h3{font-family:"Cairo";font-size:44px;min-width:170px}
+.band p{font-size:30px;margin:0}
+
+.people{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;margin-top:50px;position:relative;z-index:2}
+.person{background:#fff;border-radius:24px;padding:28px 14px;text-align:center;box-shadow:0 24px 46px -38px rgba(16,36,58,.4)}
+.person .e{font-size:64px;display:block}
+.person span{font-family:"Cairo";font-weight:800;font-size:24px;display:block;margin-top:12px}
+.outro{margin-top:54px;text-align:center;font-family:"Cairo";font-size:64px;font-weight:900;color:#0E7490;position:relative;z-index:2}
+</style>
+</head>
+<body>
+
+<section class="vscene" id="sc1">
+  <div class="badge">🎬 فيديو الدرس</div>
+  <div class="row">
+    <div class="col">
+      <span class="kicker">الدرس الثاني · الوحدة الأولى</span>
+      <h1>الخريطة<br><em>في حياتنا</em></h1>
+      <p class="sub">رحلة قصيرة نتعلم فيها كيف نقرأ الخريطة ونستخدمها في حياتنا.</p>
+    </div>
+    <img class="map" src="assets/img/egypt_map.png" alt="">
+  </div>
+  <div class="footer"><span>الدراسات الاجتماعية · الصف الرابع الابتدائي</span><span>١</span></div>
+</section>
+
+<section class="vscene" id="sc2">
+  <span class="kicker">المفهوم</span>
+  <div class="row">
+    <div class="col">
+      <h2>ما هي الخريطة؟</h2>
+      <p style="margin-top:34px">الخريطة <strong style="color:#0E7490">رسم مصغّر</strong> يوضح سطح الأرض أو جزءًا منه، باستخدام <strong style="color:#0E7490">الرموز والألوان</strong> وبمقياس رسم محدد.</p>
+      <p style="margin-top:26px;font-size:30px;color:#5B7085">ولما نرسم مكانًا صغيرًا مثل المنزل أو المدرسة، نسمّيه <strong>المخطط</strong>.</p>
+    </div>
+    <img class="map" src="assets/img/egypt_map.png" alt="" style="width:640px">
+  </div>
+  <div class="footer"><span>المفهوم</span><span>٢</span></div>
+</section>
+
+<section class="vscene" id="sc3">
+  <span class="kicker">العناصر</span>
+  <h2>للخريطة أربعة عناصر</h2>
+  <div class="cards">
+    <div class="card"><span class="ic">🏷️</span><h3>عنوان الخريطة</h3><p>يوضح موضوعها</p></div>
+    <div class="card"><span class="ic">🧭</span><h3>وردة البوصلة</h3><p>تحدد الاتجاهات</p></div>
+    <div class="card"><span class="ic">🔑</span><h3>مفتاح الخريطة</h3><p>يشرح الألوان والرموز</p></div>
+    <div class="card"><span class="ic">📏</span><h3>مقياس الرسم</h3><p>يحسب المسافات</p></div>
+  </div>
+  <div class="footer"><span>عناصر الخريطة</span><span>٣</span></div>
+</section>
+
+<section class="vscene" id="sc4">
+  <span class="kicker">مقياس الرسم</span>
+  <h2>١ سم على الخريطة = ١٠٠ كم في الواقع</h2>
+  <div class="eq">
+    <div class="box">٥ سم</div>
+    <div class="op">×</div>
+    <div class="box">١٠٠</div>
+    <div class="op">=</div>
+    <div class="box res">٥٠٠ كم</div>
+  </div>
+  <div class="ruler">
+    <div class="bar"></div>
+    <div class="labels"><span>٠</span><span>١٠٠</span><span>٢٠٠</span><span>٣٠٠</span><span>٤٠٠</span><span>٥٠٠ كم</span></div>
+  </div>
+  <div class="footer"><span>المسافة بين القاهرة وسوهاج</span><span>٤</span></div>
+</section>
+
+<section class="vscene" id="sc5">
+  <span class="kicker">الألوان</span>
+  <h2>لكل لون معنى</h2>
+  <div class="bands">
+    <div class="band"><div class="sw" style="background:#92400E"></div><h3>بني</h3><p>مناطق مرتفعة مثل الجبال والهضاب</p></div>
+    <div class="band"><div class="sw" style="background:#16A34A"></div><h3>أخضر</h3><p>سهول وأراضٍ منخفضة</p></div>
+    <div class="band"><div class="sw" style="background:#0284C7"></div><h3>أزرق</h3><p>مسطحات مائية مثل البحار والبحيرات</p></div>
+  </div>
+  <div class="footer"><span>مدلول الألوان</span><span>٥</span></div>
+</section>
+
+<section class="vscene" id="sc6">
+  <span class="kicker">في حياتنا</span>
+  <h2>الخريطة تساعد الجميع</h2>
+  <div class="people">
+    <div class="person"><span class="e">🧳</span><span>السائح</span></div>
+    <div class="person"><span class="e">👨‍🌾</span><span>المزارع</span></div>
+    <div class="person"><span class="e">🪖</span><span>الجندي</span></div>
+    <div class="person"><span class="e">👷</span><span>المهندس</span></div>
+    <div class="person"><span class="e">👩‍🏫</span><span>المعلم</span></div>
+    <div class="person"><span class="e">✈️</span><span>قائد الطائرة</span></div>
+  </div>
+  <div class="outro">الخريطة في حياتنا 🗺️</div>
+  <div class="footer"><span>أهمية الخريطة</span><span>٦</span></div>
+</section>
+
+</body>
+</html>

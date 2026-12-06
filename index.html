@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الخريطة في حياتنا — درس تفاعلي</title>
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-badge">🗺️</div>
+    <div class="brand-text">
+      <strong>الخريطة في حياتنا</strong>
+      <span>الدراسات الاجتماعية · الصف الرابع الابتدائي</span>
+    </div>
+  </div>
+
+  <div class="progress-wrap" aria-label="تقدم الدرس">
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <span class="progress-label" id="progressLabel">١ / ٩</span>
+  </div>
+
+  <button class="icon-btn" id="soundBtn" title="تشغيل/إيقاف الصوت" aria-label="تشغيل أو إيقاف الصوت">🔊</button>
+</header>
+
+<main id="app">
+
+  <!-- ============ 1 · الغلاف ============ -->
+  <section class="screen cover active" data-screen="1">
+    <div class="cover-grid">
+      <div class="cover-copy">
+        <span class="pill">الدرس الثاني · الوحدة الأولى</span>
+        <h1>الخريطة<br><em>في حياتنا</em></h1>
+        <p class="lead">رحلة ممتعة نتعلم فيها كيف نقرأ الخريطة، ونستخدمها في حياتنا اليومية.</p>
+
+        <div class="objectives">
+          <h3>🎯 في نهاية الدرس سأكون قادرًا على أن:</h3>
+          <ul>
+            <li>أميّز بين مفهومَي المخطط والخريطة.</li>
+            <li>أعدّد العناصر الأساسية للخريطة.</li>
+            <li>أستخدم مقياس الرسم لحساب المسافات.</li>
+            <li>أحدّد مدلول الألوان على الخريطة.</li>
+            <li>أفسّر أهمية الخريطة في حياتنا.</li>
+          </ul>
+        </div>
+
+        <button class="btn primary big" data-go="2">ابدأ الرحلة <span>←</span></button>
+      </div>
+
+      <div class="cover-art">
+        <div class="map-card">
+          <img src="assets/img/egypt_map.png" alt="خريطة جمهورية مصر العربية">
+          <div class="map-pin">📍</div>
+          <div class="float-chip c1">🧭 الاتجاهات</div>
+          <div class="float-chip c2">🎨 الألوان</div>
+          <div class="float-chip c3">📏 مقياس الرسم</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2 · ما الخريطة؟ ============ -->
+  <section class="screen" data-screen="2">
+    <div class="screen-head">
+      <span class="kicker">المفهوم</span>
+      <h2>ما هي الخريطة؟</h2>
+    </div>
+
+    <div class="two-col">
+      <div class="panel">
+        <p class="big-def">
+          الخريطة <strong>رسم مصغّر</strong> يوضح سطح الأرض أو جزءًا منه،
+          باستخدام <strong>الرموز والألوان</strong> وبمقياس رسم محدد.
+        </p>
+
+        <div class="compare">
+          <button class="compare-tab active" data-compare="map">🗺️ الخريطة</button>
+          <button class="compare-tab" data-compare="plan">🏠 المخطط</button>
+          <div class="compare-body" id="compareBody">
+            <p><strong>الخريطة:</strong> تمثّل مساحات كبيرة من سطح الأرض، وتستخدم الرموز والألوان ومقياس الرسم.</p>
+          </div>
+        </div>
+
+        <div class="callout">
+          <span>💡</span>
+          <p>المخطط شكل مبسّط لفكرة الخريطة، لكنه يُستخدم للمساحات الصغيرة مثل المنزل أو المدرسة.</p>
+        </div>
+      </div>
+
+      <figure class="figure">
+        <img src="assets/img/egypt_map.png" alt="خريطة مصر موضحًا عليها التضاريس والمدن">
+        <figcaption>خريطة (١) جمهورية مصر العربية</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 3 · الفيديو ============ -->
+  <section class="screen" data-screen="3">
+    <div class="screen-head">
+      <span class="kicker">شاهد وتعلّم</span>
+      <h2>كيف نقرأ الخريطة؟</h2>
+    </div>
+
+    <div class="video-wrap">
+      <video id="lessonVideo" controls playsinline poster="assets/img/video_poster.jpg">
+        <source src="assets/video/lesson.mp4" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+      <div class="video-side">
+        <h3>في هذا الفيديو</h3>
+        <ul class="check-list">
+          <li>معنى الخريطة والفرق بينها وبين المخطط.</li>
+          <li>عناصر الخريطة الأربعة.</li>
+          <li>كيف نحسب المسافة بمقياس الرسم.</li>
+          <li>أهمية الخريطة في حياتنا.</li>
+        </ul>
+        <p class="hint">يمكنك إيقاف الفيديو في أي لحظة والعودة إليه.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4 · عناصر الخريطة ============ -->
+  <section class="screen" data-screen="4">
+    <div class="screen-head">
+      <span class="kicker">اكتشف</span>
+      <h2>عناصر الخريطة</h2>
+      <p class="sub">اضغط على كل بطاقة لتكتشف وظيفتها.</p>
+    </div>
+
+    <div class="cards-4" id="elementsGrid">
+      <button class="flip-card" data-el="title">
+        <div class="fc-front"><span class="fc-icon">🏷️</span><h3>عنوان الخريطة</h3><span class="tap">اضغط للاكتشاف</span></div>
+        <div class="fc-back"><h3>عنوان الخريطة</h3><p>يوضح <strong>موضوع الخريطة</strong>، مثل: خريطة جمهورية مصر العربية.</p></div>
+      </button>
+
+      <button class="flip-card" data-el="compass">
+        <div class="fc-front"><span class="fc-icon">🧭</span><h3>وردة البوصلة</h3><span class="tap">اضغط للاكتشاف</span></div>
+        <div class="fc-back"><h3>وردة البوصلة</h3><p>تساعدنا في تحديد <strong>الأماكن والاتجاهات</strong>: شمال – جنوب – شرق – غرب.</p></div>
+      </button>
+
+      <button class="flip-card" data-el="key">
+        <div class="fc-front"><span class="fc-icon">🔑</span><h3>مفتاح الخريطة</h3><span class="tap">اضغط للاكتشاف</span></div>
+        <div class="fc-back"><h3>مفتاح الخريطة</h3><p>يشرح <strong>معنى الألوان والرموز</strong> المستخدمة في الخريطة.</p></div>
+      </button>
+
+      <button class="flip-card" data-el="scale">
+        <div class="fc-front"><span class="fc-icon">📏</span><h3>مقياس الرسم</h3><span class="tap">اضغط للاكتشاف</span></div>
+        <div class="fc-back"><h3>مقياس الرسم</h3><p>يشير إلى <strong>النسبة</strong> بين المسافة على الخريطة وما يقابلها في الواقع.</p></div>
+      </button>
+    </div>
+
+    <div class="callout center">
+      <span>🧠</span>
+      <p>تذكّر: <strong>عنوان – بوصلة – مفتاح – مقياس</strong>. أربعة عناصر تصنع خريطة نافعة.</p>
+    </div>
+  </section>
+
+  <!-- ============ 5 · مقياس الرسم ============ -->
+  <section class="screen" data-screen="5">
+    <div class="screen-head">
+      <span class="kicker">جرّب بنفسك</span>
+      <h2>مقياس الرسم</h2>
+      <p class="sub">على خريطتنا: <strong>١ سم على الخريطة = ١٠٠ كم في الواقع</strong>.</p>
+    </div>
+
+    <div class="two-col scale-layout">
+      <div class="panel">
+        <h3>مثال محلول</h3>
+        <p>المسافة بين القاهرة وسوهاج على الخريطة <strong>٥ سم</strong>. فما المسافة الحقيقية؟</p>
+        <ol class="steps">
+          <li>اقرأ المقياس: ١ سم = ١٠٠ كم.</li>
+          <li>اضرب عدد السنتيمترات × ١٠٠.</li>
+          <li>٥ × ١٠٠ = <strong>٥٠٠ كم</strong>.</li>
+        </ol>
+
+        <h3 class="mt">احسب مسافتك</h3>
+        <div class="calc">
+          <label for="cmInput">المسافة على الخريطة (سم)</label>
+          <input id="cmInput" type="range" min="1" max="10" value="5" step="1">
+          <div class="calc-row">
+            <span class="calc-value" id="cmVal">٥ سم</span>
+            <span class="calc-eq">× ١٠٠ =</span>
+            <span class="calc-result" id="kmVal">٥٠٠ كم</span>
+          </div>
+        </div>
+        <p class="hint">حرّك المؤشر وشاهد النتيجة تتغير.</p>
+      </div>
+
+      <div class="panel ruler-panel">
+        <div class="ruler">
+          <div class="ruler-line" id="rulerFill"></div>
+          <span>٠</span><span>١٠٠</span><span>٢٠٠</span><span>٣٠٠</span><span>٤٠٠</span><span>٥٠٠ كم</span>
+        </div>
+        <div class="ruler-note">
+          <span class="big-num" id="rulerNum">٥</span>
+          <span>سم على الخريطة</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6 · الألوان ============ -->
+  <section class="screen" data-screen="6">
+    <div class="screen-head">
+      <span class="kicker">نشاط تفاعلي</span>
+      <h2>مدلول الألوان على الخريطة</h2>
+      <p class="sub">اختر لونًا ثم اضغط على الوصف المناسب له.</p>
+    </div>
+
+    <div class="colors-layout">
+      <div class="chips" id="colorChips">
+        <button class="chip brown" data-color="brown"><span></span>بني</button>
+        <button class="chip green" data-color="green"><span></span>أخضر</button>
+        <button class="chip blue" data-color="blue"><span></span>أزرق</button>
+      </div>
+
+      <div class="zones" id="colorZones">
+        <button class="zone" data-answer="brown">
+          <span class="zone-icon">⛰️</span>
+          <span class="zone-text">مناطق مرتفعة مثل الجبال والهضاب</span>
+          <span class="zone-mark"></span>
+        </button>
+        <button class="zone" data-answer="green">
+          <span class="zone-icon">🌾</span>
+          <span class="zone-text">سهول وأراضٍ منخفضة</span>
+          <span class="zone-mark"></span>
+        </button>
+        <button class="zone" data-answer="blue">
+          <span class="zone-icon">🌊</span>
+          <span class="zone-text">مسطحات مائية مثل البحار والبحيرات</span>
+          <span class="zone-mark"></span>
+        </button>
+      </div>
+    </div>
+
+    <p class="feedback-line" id="colorFeedback">اختر لونًا للبدء 👆</p>
+  </section>
+
+  <!-- ============ 7 · أهمية الخريطة ============ -->
+  <section class="screen" data-screen="7">
+    <div class="screen-head">
+      <span class="kicker">في حياتنا</span>
+      <h2>أهمية الخريطة</h2>
+      <p class="sub">اضغط على كل شخص لتعرف كيف تستخدم الخريطة في عمله.</p>
+    </div>
+
+    <div class="people-grid" id="peopleGrid">
+      <button class="person" data-role="tourist"><span class="emoji">🧳</span><h3>السائح</h3><p>الوصول إلى الأماكن السياحية والأثرية.</p></button>
+      <button class="person" data-role="farmer"><span class="emoji">👨‍🌾</span><h3>المزارع</h3><p>تحديد موقع الأرض الزراعية.</p></button>
+      <button class="person" data-role="soldier"><span class="emoji">🪖</span><h3>الجندي</h3><p>تحديد المواقع العسكرية.</p></button>
+      <button class="person" data-role="engineer"><span class="emoji">👷</span><h3>المهندس</h3><p>التخطيط لإنشاء المباني والطرق.</p></button>
+      <button class="person" data-role="teacher"><span class="emoji">👩‍🏫</span><h3>المعلم والطالب</h3><p>الشرح والمذاكرة.</p></button>
+      <button class="person" data-role="pilot"><span class="emoji">✈️</span><h3>قائد الطائرة</h3><p>تحديد مسار الرحلة.</p></button>
+    </div>
+  </section>
+
+  <!-- ============ 8 · التدريبات ============ -->
+  <section class="screen" data-screen="8">
+    <div class="screen-head">
+      <span class="kicker">اختبر نفسك</span>
+      <h2>تدريبات الدرس</h2>
+      <p class="sub" id="quizCounter">السؤال ١ من ٨</p>
+    </div>
+
+    <div class="quiz-card" id="quizCard">
+      <p class="q-text" id="qText"></p>
+      <div class="options" id="qOptions"></div>
+      <div class="q-feedback" id="qFeedback" hidden></div>
+      <button class="btn primary" id="qNext" hidden>التالي ←</button>
+    </div>
+  </section>
+
+  <!-- ============ 9 · النتيجة ============ -->
+  <section class="screen" data-screen="9">
+    <div class="result-wrap">
+      <div class="result-circle">
+        <span id="scoreNum">٠</span><small>من ٨</small>
+      </div>
+      <h2 id="resultTitle">أحسنت! 🎉</h2>
+      <p id="resultMsg"></p>
+
+      <div class="summary">
+        <h3>ملخص سريع</h3>
+        <ul>
+          <li>الخريطة رسم مصغّر لسطح الأرض باستخدام الرموز والألوان ومقياس الرسم.</li>
+          <li>عناصرها: العنوان – وردة البوصلة – المفتاح – مقياس الرسم.</li>
+          <li>الألوان: بني للمرتفعات، أخضر للسهول، أزرق للمسطحات المائية.</li>
+        </ul>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn primary" id="restartBtn">أعد المحاولة 🔄</button>
+        <a class="btn ghost" href="docs/worksheet.pdf" target="_blank">حمّل ورقة العمل 📄</a>
+      </div>
+
+      <p class="credit">المحتوى مستند إلى كتاب الدراسات الاجتماعية — الصف الرابع الابتدائي.</p>
+    </div>
+  </section>
+
+</main>
+
+<nav class="bottom-nav">
+  <button class="btn ghost" id="prevBtn">→ السابق</button>
+  <div class="dots" id="dots"></div>
+  <button class="btn primary" id="nextBtn">التالي ←</button>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
